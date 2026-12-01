@@ -1,0 +1,4 @@
+<!doctype html><meta charset="utf-8"><script>
+const names={slash:'Tone_Slash.mp4',linkinpark:'Tone_LinkinPark.mp4',garymoore:'Tone_GaryMoore.mp4',andytimmons:'Tone_AndyTimmons.mp4'};
+window.addEventListener('message',e=>{const k=e.data&&e.data.get;if(!names[k])return;fetch(k+'.mp4').then(r=>r.blob()).then(b=>e.source.postMessage({key:k,video:b,name:names[k]},'*'));});
+</script>
